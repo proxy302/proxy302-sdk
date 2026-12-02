@@ -1,0 +1,34 @@
+{
+  "name": "proxy302-sdk",
+  "version": "0.1.0",
+  "description": "Official Proxy302 SDK for Node.js: add residential proxies to your own product (accounts, prices, dynamic proxies, static IPs, renewals, usage).",
+  "license": "MIT",
+  "author": "Proxy302",
+  "homepage": "https://proxy302.com",
+  "repository": { "type": "git", "url": "git+https://github.com/proxy302/proxy302-sdk.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/proxy302/proxy302-sdk/issues" },
+  "keywords": ["proxy302", "proxy", "residential-proxy", "static-ip", "sdk", "white-label"],
+  "engines": { "node": ">=18" },
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/esm/index.d.ts", "default": "./dist/esm/index.js" },
+      "require": { "types": "./dist/cjs/index.d.ts", "default": "./dist/cjs/index.js" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs test/*.test.cjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "typescript": "^5.6.0"
+  }
+}

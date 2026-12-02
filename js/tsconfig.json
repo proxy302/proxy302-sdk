@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["ES2022"], "types": ["node"], "strict": true, "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true, "declaration": true, "skipLibCheck": false, "rootDir": "src",
+    "module": "NodeNext", "moduleResolution": "NodeNext", "outDir": "dist/esm"
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.build-cjs/
+*.tgz
+__pycache__/
+*.egg-info/
+build/
+.DS_Store

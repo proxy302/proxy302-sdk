@@ -1,0 +1,1 @@
+{ "name": "proxy302-sdk-example", "private": true, "type": "module", "dependencies": { "proxy302-sdk": "file:../../js" } }
