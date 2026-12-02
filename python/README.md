@@ -1,6 +1,6 @@
 # proxy302
 
-Official [Proxy302](https://proxy302.com) SDK for Python: add residential proxies to your own product. Python 3.8+, standard library only, typed.
+Official [Proxy302](https://proxy302.com) SDK for Python: add residential proxies to your own product. Python 3.9+, standard library only, typed.
 
 The API key is your wallet: keep it on your server. Never ship it in a client.
 

@@ -7,7 +7,7 @@ name = "proxy302"
 version = "0.1.0"
 description = "Official Proxy302 SDK for Python: add residential proxies to your own product (accounts, prices, dynamic proxies, static IPs, renewals, usage)."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "Proxy302" }]
 keywords = ["proxy302", "proxy", "residential-proxy", "static-ip", "sdk", "white-label"]

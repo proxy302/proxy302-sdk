@@ -5,7 +5,7 @@ Official SDKs for [Proxy302](https://proxy302.com). Use them to add residential 
 | Language | Folder | Package | Install |
 | --- | --- | --- | --- |
 | Node.js 18+ (backend, Electron main process) | [js/](js/) | `proxy302-sdk` | `npm install proxy302-sdk` |
-| Python 3.8+ | [python/](python/) | `proxy302` | `pip install proxy302` |
+| Python 3.9+ | [python/](python/) | `proxy302` | `pip install proxy302` |
 
 **Status:** 0.1.0. Both SDKs were tested against the live API on 2026-12-02. They are not on npm or PyPI yet. Until then, install from this repository:
 

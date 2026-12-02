@@ -3,7 +3,7 @@
 For antidetect browsers, e-commerce ERPs and automation tools. Install the SDK, keep your own interface; it calls the Proxy302 open API.
 
 - Node.js 18+ (backend, Electron main process): `npm install proxy302-sdk`
-- Python 3.8+ (backend): `pip install proxy302`
+- Python 3.9+ (backend): `pip install proxy302`
 
 Both packages do the same. The examples use Node; in Python the names are snake_case, for example `createDynamicProxy` is `create_dynamic_proxy`.
 

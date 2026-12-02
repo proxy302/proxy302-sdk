@@ -6,7 +6,7 @@ cd ../js && npm install && npm run build && cd ../examples/node && npm install
 PROXY302_API_KEY="<key id>:<secret>" node index.mjs US          # 建动态代理
 PROXY302_API_KEY="<key id>:<secret>" node index.mjs US --buy    # 买 1 个静态 IP，从钱包扣款
 
-# Python 3.8+
+# Python 3.9+
 cd ../python && pip install ../../python
 PROXY302_API_KEY="<key id>:<secret>" python main.py US
 ```

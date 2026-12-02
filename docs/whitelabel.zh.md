@@ -3,7 +3,7 @@
 适合指纹浏览器、跨境 ERP、自动化工具。装 SDK，用你自己的界面，后面接 Proxy302 开放接口。
 
 - Node.js 18+（后端、Electron 主进程）：`npm install proxy302-sdk`
-- Python 3.8+（后端）：`pip install proxy302`
+- Python 3.9+（后端）：`pip install proxy302`
 
 两个包能力一样。下面用 Node 写，Python 的方法名改成下划线写法，例如 `createDynamicProxy` 是 `create_dynamic_proxy`。
 
